@@ -1,0 +1,74 @@
+
+> ori-resonance-note@0.1.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: 요일별 교시 수 및 연속 차시
+ok 1 - 요일별 교시 수 및 연속 차시
+  ---
+  duration_ms: 8.390185
+  type: 'test'
+  ...
+# Subtest: 개인 비공개 기록·임시저장·피드백 접근 분리
+ok 2 - 개인 비공개 기록·임시저장·피드백 접근 분리
+  ---
+  duration_ms: 2.223749
+  type: 'test'
+  ...
+# Subtest: 공개 기록은 최신 제출본만, 비공개 초안·피드백은 보호
+ok 3 - 공개 기록은 최신 제출본만, 비공개 초안·피드백은 보호
+  ---
+  duration_ms: 0.856966
+  type: 'test'
+  ...
+# Subtest: 수업 시작 저장은 질문 분석에 포함하고 제출 알림 없음
+ok 4 - 수업 시작 저장은 질문 분석에 포함하고 제출 알림 없음
+  ---
+  duration_ms: 1.049096
+  type: 'test'
+  ...
+# Subtest: 모둠 기록 참여자만 접근·공동 수정, 충돌 검출
+ok 5 - 모둠 기록 참여자만 접근·공동 수정, 충돌 검출
+  ---
+  duration_ms: 1.792065
+  type: 'test'
+  ...
+# Subtest: 제출 이력, 질문 ID 유지, 기록 있는 차시 변경 방지
+ok 6 - 제출 이력, 질문 ID 유지, 기록 있는 차시 변경 방지
+  ---
+  duration_ms: 0.771483
+  type: 'test'
+  ...
+# Subtest: 단원 완성본은 이후 수정에 영향받지 않고 새 판 생성
+ok 7 - 단원 완성본은 이후 수정에 영향받지 않고 새 판 생성
+  ---
+  duration_ms: 0.812404
+  type: 'test'
+  ...
+# Subtest: 프로젝트는 연계 과목 조합이 달라도 동일 프로젝트 ID
+ok 8 - 프로젝트는 연계 과목 조합이 달라도 동일 프로젝트 ID
+  ---
+  duration_ms: 9.548433
+  type: 'test'
+  ...
+# Subtest: 학생 명단 번호 중복·역할 권한·비밀번호 초기화
+ok 9 - 학생 명단 번호 중복·역할 권한·비밀번호 초기화
+  ---
+  duration_ms: 0.892716
+  type: 'test'
+  ...
+# Subtest: 사진은 사전 업로드한 참조만 허용, 삭제하면 완성본에서도 제거
+ok 10 - 사진은 사전 업로드한 참조만 허용, 삭제하면 완성본에서도 제거
+  ---
+  duration_ms: 1.923917
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 140.566255
